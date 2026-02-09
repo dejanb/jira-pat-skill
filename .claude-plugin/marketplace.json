@@ -1,0 +1,26 @@
+{
+  "name": "dejanb-skills",
+  "owner": {
+    "name": "Dejan Bosanac",
+    "email": "dejan@example.com"
+  },
+  "metadata": {
+    "description": "Claude Code skills by Dejan Bosanac"
+  },
+  "plugins": [
+    {
+      "name": "jira-pat-skill",
+      "source": {
+        "source": "github",
+        "repo": "dejanb/jira-pat-skill"
+      },
+      "description": "Jira integration using Personal Access Tokens for self-hosted/enterprise instances with SSO",
+      "version": "1.0.0",
+      "author": {
+        "name": "Dejan Bosanac"
+      },
+      "repository": "https://github.com/dejanb/jira-pat-skill",
+      "license": "Apache-2.0"
+    }
+  ]
+}
